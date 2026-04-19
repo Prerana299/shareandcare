@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "997456555723",
+    "project_id": "prerana-login-app",
+    "storage_bucket": "prerana-login-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997456555723:android:5a5d0a974e2999cb4bb54e",
+        "android_client_info": {
+          "package_name": "com.example.main"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgnMYeOKYFTsYCR2AJUdK-x-aNvhH3uqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997456555723:android:d2ea6485c351840d4bb54e",
+        "android_client_info": {
+          "package_name": "com.example.shareandcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgnMYeOKYFTsYCR2AJUdK-x-aNvhH3uqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
