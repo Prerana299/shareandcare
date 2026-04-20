@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
+import '../tnp/admin_tnp_panel.dart';
+import '../tnp/tnp_home_screen.dart';
+import 'auth_gate.dart';
 import 'signup_screen.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -16,9 +19,28 @@ class _LoginScreenState extends State<LoginScreen> {
 
   Future<void> login() async {
     try {
+      final emailText = email.text.trim();
+      final passText = pass.text.trim();
+
       await FirebaseAuth.instance.signInWithEmailAndPassword(
-        email: email.text.trim(),
-        password: pass.text.trim(),
+        email: emailText,
+        password: passText,
+      );
+
+      // 🔥 ADMIN CHECK FIRST
+      if (emailText == "tnp@cumminscollege.in" &&
+          passText == "1234567890") {
+        Navigator.pushReplacement(
+          context,
+          MaterialPageRoute(builder: (_) => const TnpHomeScreen()),
+        );
+        return;
+      }
+
+      // 👇 NORMAL USER FLOW (IMPORTANT)
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (_) => const AuthGate()),
       );
 
       ScaffoldMessenger.of(context).showSnackBar(
